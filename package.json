@@ -1,0 +1,15 @@
+{
+  "name": "apify-website-qa-auditor",
+  "version": "1.0.0",
+  "description": "Run automated real-Chromium QA audits at desktop (1280px) and mobile (390px): detect JS console errors, horizontal overflow, broken images & SEO/WCAG issues.",
+  "type": "commonjs",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  },
+  "author": "Creasework <hello@creasework.com>",
+  "license": "MIT"
+}

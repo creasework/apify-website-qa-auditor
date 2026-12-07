@@ -1,0 +1,26 @@
+{
+  "title": "Website QA Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Webpage URLs to Audit",
+      "type": "array",
+      "description": "List of public HTTP(S) URLs to audit in real Chromium (desktop 1280px + mobile 390px).",
+      "editor": "stringList",
+      "default": [
+        "https://example.com"
+      ]
+    },
+    "shotmintApiKey": {
+      "title": "Custom Shotmint API Key (optional)",
+      "type": "string",
+      "description": "Leave blank to use built-in credits automatically.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

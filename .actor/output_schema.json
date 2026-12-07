@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Website QA Audit Output",
+  "description": "Structured desktop and mobile QA audit findings for each URL.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "QA Audit Overview",
+      "description": "Overflow, console errors, broken images, and audit score per URL.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

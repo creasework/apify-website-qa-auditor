@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "website-qa-mobile-overflow-auditor",
+  "title": "Website QA, Mobile Overflow & Console Error Auditor",
+  "description": "Run automated real-Chromium QA audits at desktop (1280px) and mobile (390px): detect JS console errors, horizontal overflow, broken images & SEO/WCAG issues.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

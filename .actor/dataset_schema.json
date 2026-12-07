@@ -1,0 +1,76 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "title": "URL"
+      },
+      "passed": {
+        "type": "boolean",
+        "title": "Passed"
+      },
+      "consoleErrors": {
+        "type": "integer",
+        "title": "Console Errors"
+      },
+      "brokenImages": {
+        "type": "integer",
+        "title": "Broken Images"
+      },
+      "mobileOverflowPx": {
+        "type": "integer",
+        "title": "Mobile Overflow (px)"
+      },
+      "report": {
+        "type": "object",
+        "title": "Full QA Report"
+      }
+    },
+    "required": [
+      "url",
+      "report"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "passed",
+          "consoleErrors",
+          "brokenImages",
+          "mobileOverflowPx"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "URL",
+            "format": "link"
+          },
+          "passed": {
+            "label": "Passed",
+            "format": "boolean"
+          },
+          "consoleErrors": {
+            "label": "JS Errors",
+            "format": "number"
+          },
+          "brokenImages": {
+            "label": "Broken Images",
+            "format": "number"
+          },
+          "mobileOverflowPx": {
+            "label": "Mobile Overflow (px)",
+            "format": "number"
+          }
+        }
+      }
+    }
+  }
+}
